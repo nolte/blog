@@ -15,6 +15,10 @@ AI-drafted and human-curated.
 
 ## Local development
 
+The Node.js version lives in `.nvmrc` (`nvm use` picks it up). CI and the
+deploy workflow read the same file through `actions/setup-node`'s
+`node-version-file`, and Renovate's `nvm` manager proposes updates to it.
+
 ```bash
 task install     # or: npm install
 task dev         # or: npm run dev — http://localhost:4321
