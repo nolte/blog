@@ -84,6 +84,9 @@ P1 → P2
 | Finding | Source | Outcome | Reproduction | Issue |
 |---|---|---|---|---|
 | Node 26 update offer for the github-actions extraction vanished after preset v1 → v2 | acquire measurement | filed in PR Risk / rollout notes (unestablished cause) | Dashboard #32 edit history 16:07:19Z vs 16:07:52Z | — |
+| diff review @ 4483786 (cicd-pipeline-reviewer, read-only, did not produce the change) | operation 6 | no findings | checkout precedes setup-node in all three jobs; `.nvmrc`=24 resolves like `node-version: 24`; no other workflow pins Node | — |
 | README/CLAUDE.md still say "Astro 5" | acquire | dismissed for this run (unrelated to Node); mention to operator | `git show origin/develop:README.md` line 11 | — |
 
 ## Dispatch log
+2026-12-18 P1 generalist remediation — `.nvmrc` 24, ci.yml lint/build + deploy.yml on `node-version-file`; astro check 0 errors, build 47 pages, pre-commit green
+2026-12-18 P2 generalist remediation — README Local development paragraph
