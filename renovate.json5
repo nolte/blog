@@ -2,4 +2,11 @@
   extends: [
     'github>nolte/gh-plumbing//renovate-configs/common#v2.4.0',
   ],
+  packageRules: [
+    {
+      description: 'Hold TypeScript below 7: @astrojs/check (0.9.12, latest) declares peer typescript "^5.0.0 || ^6.0.0", so a TypeScript 7 bump fails npm install with ERESOLVE (see #49). Remove this rule once @astrojs/check supports TypeScript 7.',
+      matchPackageNames: ['typescript'],
+      allowedVersions: '<7',
+    },
+  ],
 }
